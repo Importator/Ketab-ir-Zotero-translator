@@ -8,16 +8,24 @@ This project aims to improve Zotero support for Persian-language and Iranian pub
 
 - Search for Iranian books using ISBN.
 - Retrieve bibliographic metadata from Ketab.ir.
-- Support Persian and Arabic numerals in ISBN input.
 - Import book information directly into Zotero.
 
 ## Installation
 
-1. Download the [`Ketab.ir.js`](Ketab.ir.js) file from this repository.
-2. Open Zotero.
-3. Go to **Tools → Developer → Install Translator** (menu wording may vary by Zotero version).
-4. Select the downloaded JavaScript file.
-5. Use **Add Item by Identifier** and enter the book's ISBN.
+1. Download the [`Ketab.IR.js`](Ketab.IR.js) file from this repository.
+2. Open Zotero and go to **Settings → Advanced → Files and Folders**.
+3. Click **Show Data Directory**.
+4. Close Zotero completely.
+5. Open the `translators` folder inside the data directory.
+6. Copy `Ketab.IR.js` into that folder.
+7. Restart Zotero.
+
+### Using the Translator
+
+1. Open Zotero.
+2. Click **Add Item by Identifier** (the magic wand icon).
+3. Enter the book's ISBN.
+4. Zotero will retrieve the matching bibliographic information from Ketab.ir.
 
 ## Data Source
 
@@ -39,18 +47,35 @@ This is an independent community project and is not officially affiliated with K
 
 - جست‌وجوی کتاب‌های ایرانی با استفاده از شابک.
 - دریافت اطلاعات کتاب‌شناختی از پایگاه خانه کتاب و ادبیات ایران.
-- پشتیبانی از ارقام فارسی و عربی در شابک.
 - افزودن مستقیم اطلاعات کتاب به کتابخانهٔ Zotero.
 
 ### نصب
 
-۱. فایل `Ketab.ir.js` را از مخزن دانلود کنید.
+۱. فایل [`Ketab.IR.js`](Ketab.IR.js) را از مخزن دانلود کنید.
 
-۲. نرم‌افزار Zotero را باز کنید.
+۲. نرم‌افزار Zotero را باز کنید و به مسیر زیر بروید:
 
-۳. از مسیر **Tools → Developer → Install Translator** فایل را نصب کنید.
+**Settings → Advanced → Files and Folders**
 
-۴. از قابلیت **Add Item by Identifier** برای واردکردن شابک کتاب استفاده کنید.
+۳. روی گزینهٔ **Show Data Directory** کلیک کنید.
+
+۴. نرم‌افزار Zotero را کاملاً ببندید.
+
+۵. وارد پوشهٔ `translators` در پوشهٔ داده‌های Zotero شوید.
+
+۶. فایل `Ketab.IR.js` را در این پوشه کپی کنید.
+
+۷. Zotero را دوباره اجرا کنید.
+
+### نحوه استفاده
+
+۱. نرم‌افزار Zotero را باز کنید.
+
+۲. روی گزینهٔ **Add Item by Identifier** (آیکون عصای جادویی) کلیک کنید.
+
+۳. شابک کتاب موردنظر را وارد کنید.
+
+۴. زوترو اطلاعات کتاب‌شناختی منطبق با شابک را از پایگاه خانه کتاب دریافت می‌کند.
 
 ### منبع داده
 
@@ -60,7 +85,10 @@ This is an independent community project and is not officially affiliated with K
 
 ---
 
-
 ## License
 
 This project is licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later). See the [LICENSE](LICENSE) file for details.
+
+### مجوز
+
+این پروژه تحت مجوز عمومی همگانی آفرو گنو، نسخهٔ ۳ یا بالاتر (AGPL-3.0-or-later) منتشر شده است. برای جزئیات بیشتر، فایل [LICENSE](LICENSE) را مطالعه کنید.
