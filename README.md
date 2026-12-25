@@ -35,8 +35,8 @@ This is an independent community project and is not officially affiliated with K
 
 ---
 ## Known Limitations
-
-- **Regional access restriction:** The Ketab.ir API appears to restrict access based on the request's IP address. During testing, requests from Iranian IP addresses were successful, while requests from outside Iran returned an authorization error. Therefore, the translator may not work for users accessing the API from outside Iran.
+> [!WARNING]
+> - **Regional access restriction:** The Ketab.ir API appears to restrict access based on the request's IP address. During testing, requests from Iranian IP addresses were successful, while requests from outside Iran returned an authorization error. Therefore, the translator may not work for users accessing the API from outside Iran.
 
 
 ## راهنمای فارسی
@@ -89,7 +89,7 @@ This is an independent community project and is not officially affiliated with K
 
 ## محدودیت‌های شناخته‌شده
 
-- **محدودیت دسترسی منطقه‌ای:** به نظر می‌رسد API خانه کتاب دسترسی را بر اساس نشانی IP درخواست‌کننده محدود می‌کند. در آزمایش‌های انجام‌شده، درخواست‌ها از طریق IP ایران موفق بودند، اما درخواست‌ها از خارج ایران با خطای عدم مجوز مواجه شدند. بنابراین ممکن است مترجم برای کاربرانی که از خارج ایران به API دسترسی پیدا می‌کنند، کار نکند، لذا در صورت سکونت در ایران از خاموش بودن VPN خود اطمینان حاصل کرده و در صورت اقامت در خارج از ایران نسبت به تهیه VPN مناسب با IP ایران، اقدام نمائید.
+- **محدودیت دسترسی منطقه‌ای:** به نظر می‌رسد API خانه کتاب، دسترسی را بر اساس نشانی IP درخواست‌کننده محدود می‌کند. در آزمایش‌های انجام‌شده، درخواست‌ها از طریق IP ایران موفق بودند، اما درخواست‌ها از خارج ایران با خطای عدم مجوز مواجه شدند. بنابراین ممکن است ابزار برای کاربرانی که از خارج ایران به API دسترسی پیدا می‌کنند، کار نکند، لذا در صورت سکونت در ایران از خاموش بودن VPN خود اطمینان حاصل کرده و در صورت اقامت در خارج از ایران نسبت به تهیه VPN مناسب با IP ایران، اقدام نمائید.
 
 
 ---
