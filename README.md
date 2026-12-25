@@ -64,11 +64,11 @@ This is an independent community project and is not officially affiliated with K
 6. نرم‌افزار Zotero را کاملاً ببندید.
 
 <div dir="rtl">
-۷. Zotero را دوباره اجرا کنید.
+7. Zotero را دوباره اجرا کنید.
 </div>
 
 ### نحوه استفاده
-
+<div dir="rtl">
 1. نرم‌افزار Zotero را باز کنید.
 
 2. روی گزینهٔ **Add Item by Identifier** (آیکون عصای جادویی) کلیک کنید.
@@ -76,7 +76,7 @@ This is an independent community project and is not officially affiliated with K
 3. شابک کتاب موردنظر را وارد کنید.
 
 4. زوترو اطلاعات کتاب‌شناختی منطبق با شابک را از پایگاه خانه کتاب دریافت می‌کند.
-
+</div>
 ### منبع داده
 
 اطلاعات کتاب‌شناختی از API جست‌وجوی عمومی [خانه کتاب و ادبیات ایران](https://search.ketab.ir/) دریافت می‌شود.
