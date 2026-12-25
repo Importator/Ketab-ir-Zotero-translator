@@ -34,6 +34,10 @@ Metadata is retrieved from the public-facing search API of [Ketab.ir](https://se
 This is an independent community project and is not officially affiliated with Ketab.ir or Zotero.
 
 ---
+## Known Limitations
+
+- **Regional access restriction:** The Ketab.ir API appears to restrict access based on the request's IP address. During testing, requests from Iranian IP addresses were successful, while requests from outside Iran returned an authorization error. Therefore, the translator may not work for users accessing the API from outside Iran.
+
 
 ## راهنمای فارسی
 
@@ -81,6 +85,13 @@ This is an independent community project and is not officially affiliated with K
 
 اطلاعات کتاب‌شناختی از API جست‌وجوی عمومی [خانه کتاب و ادبیات ایران](https://search.ketab.ir/) دریافت می‌شود.
 این پروژه مستقل و جامعه‌محور است و وابستگی رسمی به Zotero یا خانه کتاب و ادبیات ایران ندارد.
+
+
+## محدودیت‌های شناخته‌شده
+
+- **محدودیت دسترسی منطقه‌ای:** به نظر می‌رسد API خانه کتاب دسترسی را بر اساس نشانی IP درخواست‌کننده محدود می‌کند. در آزمایش‌های انجام‌شده، درخواست‌ها از طریق IP ایران موفق بودند، اما درخواست‌ها از خارج ایران با خطای عدم مجوز مواجه شدند. بنابراین ممکن است مترجم برای کاربرانی که از خارج ایران به API دسترسی پیدا می‌کنند، کار نکند، لذا در صورت سکونت در ایران از خاموش بودن VPN خود اطمینان حاصل کرده و در صورت اقامت در خارج از ایران نسبت به تهیه VPN مناسب با IP ایران، اقدام نمائید.
+
+
 ---
 
 ## License
