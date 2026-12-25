@@ -13,7 +13,7 @@ This project aims to improve Zotero support for Persian-language and Iranian pub
 ## Installation
 
 1. Download the [`Ketab.IR.js`](Ketab.IR.js) file from this repository.
-2. Open Zotero and go to **Settings → Advanced → Files and Folders**.
+2. Open Zotero and go to **Edit → Settings → Advanced → Files and Folders**.
 3. Click **Show Data Directory**.
 4. Close Zotero completely.
 5. Open the `translators` folder inside the data directory.
@@ -56,7 +56,7 @@ This is an independent community project and is not officially affiliated with K
 1. فایل [`Ketab.IR.js`](Ketab.IR.js) را از مخزن دانلود کنید.
 2. نرم‌افزار Zotero را باز کنید و به مسیر زیر بروید:
 
-**Settings → Advanced → Files and Folders**
+**Edit → Settings → Advanced → Files and Folders**
 
 3. روی گزینهٔ **Show Data Directory** کلیک کنید.
 4. وارد پوشهٔ `translators` در پوشهٔ داده‌های Zotero شوید.
