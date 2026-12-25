@@ -38,8 +38,9 @@ This is an independent community project and is not officially affiliated with K
 ## راهنمای فارسی
 
 ### معرفی
-
+<div dir="rtl">
 **Ketab.ir – Zotero Translator** یک مترجم اختصاصی برای نرم‌افزار مدیریت منابع علمی Zotero است که امکان دریافت اطلاعات کتاب‌شناختی کتاب‌های ایرانی را با استفاده از شناسهٔ شابک (ISBN) فراهم می‌کند.
+</div>
 
 هدف پروژه، بهبود پشتیبانی زوترو از کتاب‌های فارسی و انتشارات ایرانی است.
 
@@ -64,9 +65,9 @@ This is an independent community project and is not officially affiliated with K
 ۵. وارد پوشهٔ `translators` در پوشهٔ داده‌های Zotero شوید.
 
 ۶. فایل `Ketab.IR.js` را در این پوشه کپی کنید.
-
+<div dir="rtl">
 ۷. Zotero را دوباره اجرا کنید.
-
+</div>
 ### نحوه استفاده
 
 ۱. نرم‌افزار Zotero را باز کنید.
@@ -89,6 +90,5 @@ This is an independent community project and is not officially affiliated with K
 
 This project is licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later). See the [LICENSE](LICENSE) file for details.
 
-### مجوز
 
 این پروژه تحت مجوز عمومی همگانی آفرو گنو، نسخهٔ ۳ یا بالاتر (AGPL-3.0-or-later) منتشر شده است. برای جزئیات بیشتر، فایل [LICENSE](LICENSE) را مطالعه کنید.
